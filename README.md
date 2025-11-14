@@ -5,7 +5,7 @@
 
 clone the repo:
 ```bash
-project repo: https://github.com/MarvinH02/AI-Healthcare-Assistant.git
+project repo: https://github.com/joarenekvist25/AI-Healthcare-Assistant.git
 ```
 
 ### STEP2:
